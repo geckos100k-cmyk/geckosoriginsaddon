@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "geckosoriginsaddon",
+	"version": "${version}",
+	"name": "Geckos origins addon",
+	"description": "my addon :D",
+	"authors": [
+		"geckos10k"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/geckosoriginsaddon/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.geckos10k.geckosoriginsaddon.GeckosOriginsAddon"
+		],
+		"fabric-datagen": [
+			"net.geckos10k.geckosoriginsaddon.GeckosOriginsAddonDataGenerator"
+		],
+		"client": [
+			"net.geckos10k.geckosoriginsaddon.GeckosOriginsAddonClient"
+		]
+	},
+	"mixins": [
+		"geckosoriginsaddon.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
